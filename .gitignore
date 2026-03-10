@@ -1,0 +1,50 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# ==============================
+# Node
+# ==============================
+node_modules/
+dist/
+
+# ==============================
+# Environment
+# ==============================
+.env
+.env.example
+
+# ==============================
+# Python Virtual Environment
+# ==============================
+denv/
+
+
+# ==============================
+# ML Model Files
+# ==============================
+*.joblib
+
+
+# ==============================
+# Large Data Files
+# ==============================
+f_cleaned_retail_store.csv
+f_cleaned_retail_store.xlsx
+retail_store_inventory (1).csv
+
+# ==============================
+# Jupyter
+# ==============================
+.ipynb_checkpoints/
+
+# ==============================
+# OS Files
+# ==============================
+.DS_Store
+Thumbs.db
